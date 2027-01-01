@@ -1,0 +1,19 @@
+nixpacks-llms.txt
+=================
+
+STATUS: Not Adopted
+Nixpacks is not used by this project. Builds will use standard multi-stage Dockerfiles (Maven for the Java 21 backend, pnpm for Vue 3 frontends) orchestrated by Docker Compose.
+
+PROJECT USAGE
+Not applicable. Do not add nixpacks.toml or Nixpacks build steps without an approved ADR.
+
+SOURCE METADATA
+- Title: Nixpacks
+- URL: https://nixpacks.com/
+- Version / commit: not pinned (not adopted)
+- Retrieved at: 2027-01-01
+- Scope: Build and deployment tooling
+
+UPDATE RULES
+- Keep STATUS: Not Adopted unless an approved ADR adopts Nixpacks.
+- Put operational deployment baselines in docs/RELIABILITY.md.

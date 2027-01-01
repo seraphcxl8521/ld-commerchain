@@ -1,0 +1,18 @@
+uv-llms.txt
+===========
+
+STATUS: Not Adopted
+uv (Python package manager) is not used by this project. The backend uses Java 21 + Maven, frontends use Node.js + pnpm, and repo automation scripts use Node.js (.mjs) or POSIX shell.
+
+PROJECT USAGE
+Not applicable. Do not introduce Python runtime dependencies or pyproject.toml into application builds without an approved ADR.
+
+SOURCE METADATA
+- Title: uv
+- URL: https://docs.astral.sh/uv/
+- Version / commit: not pinned (not adopted)
+- Retrieved at: 2027-01-01
+- Scope: Python packaging and virtual environment tooling
+
+UPDATE RULES
+- Keep STATUS: Not Adopted unless an approved ADR adopts Python tooling.
