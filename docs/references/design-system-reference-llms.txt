@@ -1,0 +1,21 @@
+design-system-reference-llms.txt
+================================
+
+STATUS
+Adopted (2027-01-01): Element Plus (PC admin) and Wot Design Uni (uni-app mobile / mini-program), following a clean light-theme visual baseline aligned with ld-distro-dms and ld-car-dealership-erp.
+
+PROJECT USAGE
+- Authoritative project decisions: docs/DESIGN.md
+- PC admin (frontend-admin): Vue 3 + TypeScript + Vite + Pinia + Element Plus
+- Mobile / Mini-program (frontend-mobile): uni-app CLI (Vue 3 + TypeScript) + Wot Design Uni (single codebase for WeChat Mini-Program + H5 fallback)
+
+SOURCE METADATA
+- Title: Element Plus; Wot Design Uni
+- URL: https://element-plus.org/ ; https://wot-design-uni.pages.dev/
+- Version / commit: to be pinned upon frontend skeleton initialization
+- Retrieved at: 2027-01-01
+- Scope: UI components, tokens, form/table patterns, and mobile multi-role views
+
+UPDATE RULES
+- Put project-specific visual and interaction rules in docs/DESIGN.md; do not duplicate them here.
+- Never include proprietary assets, private credentials, or secrets.
